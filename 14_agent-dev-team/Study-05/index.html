@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 공감 다이어리</title>
+<style>
+  :root { --bg: #fdf6ee; --card: #fffdf9; --text: #4a3b31; --muted: #9a8577; --accent: #e78a61; --soft: #fbe7d8; --line: #f0e2d4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Gowun Dodum", "Pretendard", "Malgun Gothic", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 18px 64px; }
+  header { text-align: center; margin-bottom: 24px; }
+  header h1 { font-size: 30px; }
+  header p { color: var(--muted); }
+  .card { background: var(--card); border-radius: 22px; padding: 24px; box-shadow: 0 10px 30px rgba(150, 100, 70, .08); margin-bottom: 18px; }
+  textarea { width: 100%; min-height: 90px; resize: vertical; border: 2px solid var(--line); border-radius: 14px; padding: 14px; font: inherit; background: #fff; color: inherit; }
+  textarea:focus { outline: none; border-color: var(--accent); }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 10px; flex-wrap: wrap; }
+  .count { font-size: 13px; color: var(--muted); }
+  .btn { border: none; border-radius: 99px; padding: 12px 22px; font: inherit; cursor: pointer; }
+  .btn.primary { background: var(--accent); color: #fff; font-weight: 700; }
+  .btn.primary:disabled { opacity: .5; cursor: wait; }
+  .btn.ghost { background: var(--soft); color: #a3583a; }
+  .result { display: none; margin-top: 18px; padding: 20px; border-radius: 18px; background: var(--soft); animation: up .4s ease; }
+  .result.show { display: block; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .emo { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .emo .face { font-size: 46px; }
+  .emo b { font-size: 20px; }
+  .meter { height: 8px; background: #fff; border-radius: 99px; overflow: hidden; margin-top: 4px; width: 160px; }
+  .meter i { display: block; height: 100%; background: var(--accent); }
+  .tags span { display: inline-block; background: #fff; border-radius: 99px; padding: 2px 10px; margin: 2px; font-size: 13px; }
+  .message { margin-top: 12px; white-space: pre-wrap; }
+  .error { color: #c0392b; margin-top: 10px; }
+  h2 { font-size: 18px; margin-bottom: 12px; }
+  .stats { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .stats span { background: var(--soft); border-radius: 99px; padding: 4px 12px; font-size: 14px; }
+  .entry { border-top: 1px dashed var(--line); padding: 14px 0; }
+  .entry .meta { font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; }
+  .entry .text { margin: 4px 0; }
+  .entry .reply { font-size: 14px; color: #7a5a48; background: #fff6ee; border-radius: 12px; padding: 8px 12px; }
+  .entry button { border: none; background: none; color: var(--muted); cursor: pointer; }
+  .empty { color: var(--muted); text-align: center; padding: 18px 0; }
+  details { margin-top: 6px; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 14px; }
+  .key-row { display: flex; gap: 8px; margin-top: 10px; }
+  .key-row input { flex: 1; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font: inherit; }
+  .notice { font-size: 13px; color: var(--muted); margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🌙 AI 공감 다이어리</h1>
+    <p>오늘 있었던 일을 한 줄로 적어 주세요. 마음을 읽고 따뜻하게 답해 드릴게요.</p>
+  </header>
+
+  <section class="card">
+    <textarea id="diary" maxlength="500" placeholder="예) 발표를 무사히 끝내서 정말 뿌듯한 하루였다."></textarea>
+    <div class="row">
+      <span class="count" id="count">0 / 500</span>
+      <button class="btn primary" id="analyze">감정 분석하기</button>
+    </div>
+    <p class="error" id="error" hidden></p>
+    <div class="result" id="result">
+      <div class="emo">
+        <div class="face" id="r-emoji"></div>
+        <div><b id="r-emotion"></b><div class="meter"><i id="r-meter"></i></div><span class="count" id="r-intensity"></span></div>
+      </div>
+      <div class="tags" id="r-keywords"></div>
+      <p class="message" id="r-message"></p>
+    </div>
+    <details id="key-box">
+      <summary>🔑 API 키 설정</summary>
+      <p class="notice">같은 폴더의 <code>.env</code>에서 키를 자동으로 읽습니다(로컬 서버로 열었을 때). 파일을 더블 클릭해 열었다면 아래에 키를 입력하세요. 키는 이 브라우저에만 저장됩니다.</p>
+      <div class="key-row"><input id="key-input" type="password" placeholder="sk-or-v1-…"><button class="btn ghost" id="key-save">저장</button></div>
+      <p class="notice" id="key-status"></p>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>📖 나의 감정 기록</h2>
+    <div class="stats" id="stats"></div>
+    <div id="entries"></div>
+  </section>
+</div>
+
+<script>
+const MODEL = 'deepseek/deepseek-chat-v3.1:free';
+const API_URL = 'https://openrouter.ai/api/v1/chat/completions';
+const ENTRIES_KEY = 'empathy-diary.entries';
+const KEY_KEY = 'empathy-diary.apikey';
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
+};
+
+// ---------- 백엔드: API 키 · 감정 분석 ----------
+let apiKey = store.get(KEY_KEY, '');
+async function loadKeyFromEnv() {
+  if (apiKey || location.protocol === 'file:') return;
+  try {
+    const res = await fetch('.env', { cache: 'no-store' });
+    if (!res.ok) return;
+    const m = (await res.text()).match(/^\s*OPENROUTER_API_KEY\s*=\s*["']?([^"'\s]+)/m);
+    if (m) apiKey = m[1];
+  } catch {}
+}
+function updateKeyStatus() {
+  $('#key-status').textContent = apiKey ? '✅ API 키가 설정되어 있어요.' : '⚠️ API 키가 아직 없어요.';
+  if (!apiKey) $('#key-box').open = true;
+}
+
+async function analyzeEmotion(text) {
+  if (!apiKey) throw new Error('API 키가 없어요. 아래 [API 키 설정]에서 OpenRouter 키를 입력해 주세요.');
+  const system = `너는 따뜻한 심리 상담사이자 일기 친구야. 사용자의 일기를 읽고 감정을 분석해.
+반드시 아래 JSON 하나로만 답해. 다른 말은 쓰지 마.
+{"emotion":"기쁨|뿌듯함|설렘|평온|감사|슬픔|외로움|불안|분노|지침|복합 중 하나","emoji":"감정에 맞는 이모지 1개",
+ "intensity":1~10 정수,"keywords":["일기 속 핵심 단어 최대 3개"],
+ "message":"2~4문장의 공감과 위로. 사용자의 상황을 구체적으로 언급하고, 판단하거나 가르치지 말 것"}
+사용자가 자해나 극단적 선택을 언급하면 message에 공감과 함께 1393(자살예방상담전화) 또는 109에 도움을 요청하도록 부드럽게 안내해.`;
+  let res;
+  try {
+    res = await fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${apiKey}`, 'Content-Type': 'application/json', 'X-Title': 'AI Empathy Diary' },
+      body: JSON.stringify({ model: MODEL, temperature: 0.7, messages: [{ role: 'system', content: system }, { role: 'user', content: text }] }),
+    });
+  } catch { throw new Error('인터넷 연결을 확인해 주세요.'); }
+  if (res.status === 401) throw new Error('API 키가 올바르지 않아요. 키를 다시 확인해 주세요.');
+  if (res.status === 429) throw new Error('무료 사용 한도를 넘었어요. 잠시 후 다시 시도해 주세요.');
+  if (!res.ok) throw new Error(`분석에 실패했어요. (오류 ${res.status})`);
+  const data = await res.json();
+  const content = data?.choices?.[0]?.message?.content || '';
+  const json = content.match(/\{[\s\S]*\}/);
+  if (!json) throw new Error('AI 응답을 이해하지 못했어요. 다시 시도해 주세요.');
+  const r = JSON.parse(json[0]);
+  return {
+    emotion: String(r.emotion || '복합'), emoji: String(r.emoji || '💭').slice(0, 4),
+    intensity: Math.min(10, Math.max(1, parseInt(r.intensity, 10) || 5)),
+    keywords: Array.isArray(r.keywords) ? r.keywords.slice(0, 3).map(String) : [],
+    message: String(r.message || '오늘 하루도 정말 수고 많았어요.'),
+  };
+}
+
+// ---------- 프런트엔드: 화면 ----------
+function showResult(r) {
+  $('#r-emoji').textContent = r.emoji;
+  $('#r-emotion').textContent = r.emotion;
+  $('#r-meter').style.width = r.intensity * 10 + '%';
+  $('#r-intensity').textContent = `감정 강도 ${r.intensity}/10`;
+  $('#r-keywords').innerHTML = '';
+  r.keywords.forEach(k => { const s = document.createElement('span'); s.textContent = '#' + k; $('#r-keywords').appendChild(s); });
+  $('#r-message').textContent = r.message;
+  $('#result').classList.add('show');
+}
+
+function renderEntries() {
+  const entries = store.get(ENTRIES_KEY, []).sort((a, b) => b.time - a.time);
+  const box = $('#entries');
+  box.innerHTML = '';
+  if (!entries.length) { box.innerHTML = '<p class="empty">아직 기록이 없어요. 첫 일기를 써 보세요 ✍️</p>'; $('#stats').innerHTML = ''; return; }
+  const counts = {};
+  entries.forEach(e => { counts[e.emotion] = (counts[e.emotion] || 0) + 1; });
+  $('#stats').innerHTML = '';
+  Object.entries(counts).sort((a, b) => b[1] - a[1]).forEach(([emo, n]) => {
+    const s = document.createElement('span');
+    const sample = entries.find(e => e.emotion === emo);
+    s.textContent = `${sample.emoji} ${emo} ${n}`;
+    $('#stats').appendChild(s);
+  });
+  entries.forEach(e => {
+    const div = document.createElement('div');
+    div.className = 'entry';
+    const meta = document.createElement('div'); meta.className = 'meta';
+    const when = document.createElement('span');
+    when.textContent = `${e.emoji} ${e.emotion} · ${new Date(e.time).toLocaleString('ko-KR', { dateStyle: 'medium', timeStyle: 'short' })}`;
+    const del = document.createElement('button'); del.textContent = '삭제';
+    del.onclick = () => { if (confirm('이 기록을 삭제할까요?')) { store.set(ENTRIES_KEY, store.get(ENTRIES_KEY, []).filter(x => x.id !== e.id)); renderEntries(); } };
+    meta.append(when, del);
+    const text = document.createElement('p'); text.className = 'text'; text.textContent = e.text;
+    const reply = document.createElement('p'); reply.className = 'reply'; reply.textContent = '💌 ' + e.message;
+    div.append(meta, text, reply);
+    box.appendChild(div);
+  });
+}
+
+$('#diary').addEventListener('input', e => { $('#count').textContent = `${e.target.value.length} / 500`; });
+$('#analyze').addEventListener('click', async () => {
+  const text = $('#diary').value.trim();
+  const err = $('#error');
+  err.hidden = true;
+  if (!text) { err.textContent = '오늘 있었던 일을 먼저 적어 주세요.'; err.hidden = false; return; }
+  const btn = $('#analyze');
+  btn.disabled = true; btn.textContent = '마음을 읽는 중…';
+  try {
+    const r = await analyzeEmotion(text);
+    showResult(r);
+    const entries = store.get(ENTRIES_KEY, []);
+    entries.push({ id: Date.now().toString(36), time: Date.now(), text, ...r });
+    if (!store.set(ENTRIES_KEY, entries)) throw new Error('기록을 저장하지 못했어요(브라우저 저장 공간 확인).');
+    $('#diary').value = ''; $('#count').textContent = '0 / 500';
+    renderEntries();
+  } catch (e) {
+    err.textContent = '😥 ' + e.message; err.hidden = false;
+  } finally {
+    btn.disabled = false; btn.textContent = '감정 분석하기';
+  }
+});
+$('#key-save').addEventListener('click', () => {
+  const v = $('#key-input').value.trim();
+  if (!v) return;
+  apiKey = v; store.set(KEY_KEY, v); $('#key-input').value = ''; updateKeyStatus();
+});
+
+loadKeyFromEnv().then(updateKeyStatus);
+renderEntries();
+</script>
+</body>
+</html>

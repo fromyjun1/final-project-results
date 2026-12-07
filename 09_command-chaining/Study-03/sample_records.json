@@ -1,0 +1,2256 @@
+[
+ {
+  "player": "민준",
+  "avatar": "🐯",
+  "mode": "normal",
+  "score": 150,
+  "correct": 12,
+  "total": 12,
+  "rate": 100,
+  "hints": 1,
+  "durationSec": 234,
+  "date": "2026-12-01T19:00:00.000Z",
+  "answers": [
+   {
+    "id": 3,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 1,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "민준",
+  "avatar": "🐯",
+  "mode": "normal",
+  "score": 145,
+  "correct": 11,
+  "total": 12,
+  "rate": 92,
+  "hints": 1,
+  "durationSec": 260,
+  "date": "2026-12-01T10:00:00.000Z",
+  "answers": [
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 16,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 34,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "민준",
+  "avatar": "🐯",
+  "mode": "normal",
+  "score": 160,
+  "correct": 10,
+  "total": 12,
+  "rate": 83,
+  "hints": 0,
+  "durationSec": 91,
+  "date": "2026-12-02T16:00:00.000Z",
+  "answers": [
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 17,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 16,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 11,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 23,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 40,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 38,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "서연",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 155,
+  "correct": 10,
+  "total": 12,
+  "rate": 83,
+  "hints": 0,
+  "durationSec": 126,
+  "date": "2026-12-01T15:00:00.000Z",
+  "answers": [
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 3,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 11,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 29,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 27,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 40,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "서연",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 85,
+  "correct": 7,
+  "total": 12,
+  "rate": 58,
+  "hints": 1,
+  "durationSec": 267,
+  "date": "2026-12-05T15:00:00.000Z",
+  "answers": [
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 3,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 11,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 14,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 29,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 23,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "서연",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 120,
+  "correct": 8,
+  "total": 12,
+  "rate": 67,
+  "hints": 0,
+  "durationSec": 209,
+  "date": "2026-12-07T12:00:00.000Z",
+  "answers": [
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 14,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 36,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 34,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 38,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "서연",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 85,
+  "correct": 5,
+  "total": 12,
+  "rate": 42,
+  "hints": 1,
+  "durationSec": 288,
+  "date": "2026-12-07T12:00:00.000Z",
+  "answers": [
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 22,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "도윤",
+  "avatar": "🐼",
+  "mode": "normal",
+  "score": 95,
+  "correct": 6,
+  "total": 12,
+  "rate": 50,
+  "hints": 0,
+  "durationSec": 121,
+  "date": "2026-12-04T17:00:00.000Z",
+  "answers": [
+   {
+    "id": 3,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 2,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 11,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 16,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 29,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "도윤",
+  "avatar": "🐼",
+  "mode": "normal",
+  "score": 95,
+  "correct": 9,
+  "total": 12,
+  "rate": 75,
+  "hints": 1,
+  "durationSec": 291,
+  "date": "2026-12-02T11:00:00.000Z",
+  "answers": [
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 2,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 17,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 14,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 22,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 23,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 36,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "하은",
+  "avatar": "🐧",
+  "mode": "normal",
+  "score": 110,
+  "correct": 9,
+  "total": 12,
+  "rate": 75,
+  "hints": 5,
+  "durationSec": 141,
+  "date": "2026-12-03T14:00:00.000Z",
+  "answers": [
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 1,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 27,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 38,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": true
+   }
+  ]
+ },
+ {
+  "player": "하은",
+  "avatar": "🐧",
+  "mode": "normal",
+  "score": 140,
+  "correct": 9,
+  "total": 12,
+  "rate": 75,
+  "hints": 0,
+  "durationSec": 155,
+  "date": "2026-12-04T12:00:00.000Z",
+  "answers": [
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "지호",
+  "avatar": "🚀",
+  "mode": "normal",
+  "score": 90,
+  "correct": 7,
+  "total": 12,
+  "rate": 58,
+  "hints": 2,
+  "durationSec": 282,
+  "date": "2026-12-02T19:00:00.000Z",
+  "answers": [
+   {
+    "id": 2,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 14,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 23,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 38,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "지호",
+  "avatar": "🚀",
+  "mode": "normal",
+  "score": 50,
+  "correct": 4,
+  "total": 12,
+  "rate": 33,
+  "hints": 0,
+  "durationSec": 154,
+  "date": "2026-12-07T11:00:00.000Z",
+  "answers": [
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 29,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 27,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "수아",
+  "avatar": "🙂",
+  "mode": "normal",
+  "score": 120,
+  "correct": 9,
+  "total": 12,
+  "rate": 75,
+  "hints": 2,
+  "durationSec": 205,
+  "date": "2026-12-03T16:00:00.000Z",
+  "answers": [
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 17,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 22,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 34,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "수아",
+  "avatar": "🙂",
+  "mode": "normal",
+  "score": 110,
+  "correct": 8,
+  "total": 12,
+  "rate": 67,
+  "hints": 1,
+  "durationSec": 240,
+  "date": "2026-12-01T15:00:00.000Z",
+  "answers": [
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 2,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 20,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 29,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 33,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "수아",
+  "avatar": "🙂",
+  "mode": "normal",
+  "score": 95,
+  "correct": 8,
+  "total": 12,
+  "rate": 67,
+  "hints": 0,
+  "durationSec": 156,
+  "date": "2026-12-04T13:00:00.000Z",
+  "answers": [
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 1,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 11,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 23,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 36,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "예준",
+  "avatar": "🐯",
+  "mode": "normal",
+  "score": 80,
+  "correct": 6,
+  "total": 12,
+  "rate": 50,
+  "hints": 2,
+  "durationSec": 145,
+  "date": "2026-12-01T14:00:00.000Z",
+  "answers": [
+   {
+    "id": 8,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 22,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 34,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 38,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "예준",
+  "avatar": "🐯",
+  "mode": "normal",
+  "score": 55,
+  "correct": 4,
+  "total": 12,
+  "rate": 33,
+  "hints": 1,
+  "durationSec": 154,
+  "date": "2026-12-05T16:00:00.000Z",
+  "answers": [
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 17,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 23,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 38,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "예준",
+  "avatar": "🐯",
+  "mode": "normal",
+  "score": 95,
+  "correct": 6,
+  "total": 12,
+  "rate": 50,
+  "hints": 2,
+  "durationSec": 91,
+  "date": "2026-12-07T14:00:00.000Z",
+  "answers": [
+   {
+    "id": 2,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 19,
+    "category": "과학",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 14,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 27,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 40,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "지우",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 155,
+  "correct": 11,
+  "total": 12,
+  "rate": 92,
+  "hints": 2,
+  "durationSec": 209,
+  "date": "2026-12-01T14:00:00.000Z",
+  "answers": [
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 2,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 4,
+    "category": "한국사",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 14,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 24,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 28,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 34,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 35,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 39,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "지우",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 70,
+  "correct": 7,
+  "total": 12,
+  "rate": 58,
+  "hints": 3,
+  "durationSec": 281,
+  "date": "2026-12-01T19:00:00.000Z",
+  "answers": [
+   {
+    "id": 7,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 18,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 21,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 22,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": true
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 36,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": true
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "지우",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 140,
+  "correct": 10,
+  "total": 12,
+  "rate": 83,
+  "hints": 0,
+  "durationSec": 256,
+  "date": "2026-12-01T17:00:00.000Z",
+  "answers": [
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 5,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 16,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 11,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 15,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 26,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 29,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 31,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 40,
+    "category": "예술과 문화",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ },
+ {
+  "player": "지우",
+  "avatar": "🦊",
+  "mode": "normal",
+  "score": 150,
+  "correct": 10,
+  "total": 12,
+  "rate": 83,
+  "hints": 0,
+  "durationSec": 152,
+  "date": "2026-12-05T18:00:00.000Z",
+  "answers": [
+   {
+    "id": 9,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 10,
+    "category": "한국사",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 6,
+    "category": "한국사",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 13,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 17,
+    "category": "과학",
+    "difficulty": "중급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 12,
+    "category": "과학",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 22,
+    "category": "지리",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 25,
+    "category": "지리",
+    "difficulty": "초급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 30,
+    "category": "지리",
+    "difficulty": "상급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 34,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   },
+   {
+    "id": 32,
+    "category": "예술과 문화",
+    "difficulty": "초급",
+    "correct": false,
+    "hint": false
+   },
+   {
+    "id": 37,
+    "category": "예술과 문화",
+    "difficulty": "중급",
+    "correct": true,
+    "hint": false
+   }
+  ]
+ }
+]

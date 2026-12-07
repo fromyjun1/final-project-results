@@ -1,0 +1,13 @@
+# 비밀 정보 — 절대 올리지 않음
+.env
+.env.*
+!.env.example
+# 실행 중 생성되는 파일
+__pycache__/
+*.pyc
+data/
+backup/
+*.keras
+quiz_records.json
+.DS_Store
+Thumbs.db

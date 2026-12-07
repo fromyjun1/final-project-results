@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>상식 퀴즈 게임</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>🧠 상식 퀴즈 <small id="stage-label"></small></h1>
+  <nav id="nav" hidden>
+    <button id="nav-rank" class="link">🏆 순위</button>
+    <button id="nav-stats" class="link">📊 통계</button>
+    <button id="nav-profile" class="link">👤 프로필</button>
+  </nav>
+</header>
+
+<main>
+  <!-- 시작 화면 -->
+  <section id="start-screen" class="screen card">
+    <h2>4지선다 상식 퀴즈</h2>
+    <p class="muted">한국사 · 과학 · 지리 · 예술과 문화 네 분야의 문제를 풀어 보세요.</p>
+    <p id="player-greeting" class="greet"></p>
+    <div id="modes" class="modes"></div>
+  </section>
+
+  <!-- 문제 화면 -->
+  <section id="quiz-screen" class="screen card">
+    <div class="q-top">
+      <span id="q-progress"></span>
+      <span id="lives"></span>
+      <span id="timer" class="timer" hidden></span>
+      <span id="score" class="score"></span>
+    </div>
+    <div class="progress"><div id="progress-fill"></div></div>
+    <div class="tags"><span id="q-category" class="tag"></span><span id="q-difficulty" class="tag soft"></span></div>
+    <h2 id="q-text" class="q-text"></h2>
+    <div id="options" class="options"></div>
+    <button id="hint-btn" class="btn ghost" hidden></button>
+    <p id="hint" class="hint" hidden></p>
+    <div id="feedback" class="feedback"></div>
+    <div class="row-end">
+      <button class="btn ghost" data-go-home>그만하기</button>
+      <button id="next-btn" class="btn primary" hidden></button>
+    </div>
+  </section>
+
+  <!-- 결과 화면 -->
+  <section id="result-screen" class="screen card center">
+    <h2>게임 종료</h2>
+    <div id="result-score" class="big-score"></div>
+    <p id="result-msg"></p>
+    <div id="result-detail" class="detail"></div>
+    <div class="row-center">
+      <button id="restart-btn" class="btn primary">다시 하기</button>
+      <button id="rank-btn" class="btn ghost" hidden>순위 확인</button>
+    </div>
+  </section>
+
+  <!-- 리더보드 (STAGE 3) -->
+  <section id="leaderboard-screen" class="screen card">
+    <h2>🏆 리더보드 TOP 10</h2>
+    <div id="lb-tabs" class="tabs">
+      <button class="chip" data-mode="normal">일반</button>
+      <button class="chip" data-mode="speed">스피드</button>
+      <button class="chip" data-mode="survival">서바이벌</button>
+    </div>
+    <table class="table"><thead><tr><th>순위</th><th>플레이어</th><th>점수</th><th>정답률</th><th>날짜</th></tr></thead><tbody id="lb-body"></tbody></table>
+    <div class="row-end"><button class="btn ghost" data-go-home>처음으로</button></div>
+  </section>
+
+  <!-- 통계 (STAGE 3) -->
+  <section id="stats-screen" class="screen card">
+    <h2>📊 나의 통계</h2>
+    <div id="stats-summary" class="stats"></div>
+    <h3>카테고리별 정답률</h3>
+    <div id="stats-cats"></div>
+    <h3>최근 기록</h3>
+    <ul id="stats-recent" class="recent"></ul>
+    <div class="row-end">
+      <button id="export-records" class="btn ghost">기록 내보내기(JSON)</button>
+      <button class="btn primary" data-go-home>처음으로</button>
+    </div>
+  </section>
+</main>
+
+<!-- 프로필 (STAGE 3) -->
+<dialog id="profile-dialog">
+  <form method="dialog" class="dialog-body">
+    <h2>👤 프로필</h2>
+    <label>닉네임 <input id="profile-name" type="text" maxlength="12" placeholder="최대 12자"></label>
+    <p>아바타</p>
+    <div id="avatars" class="avatars"><button type="button">🙂</button><button type="button">🐯</button><button type="button">🦊</button><button type="button">🐼</button><button type="button">🐧</button><button type="button">🚀</button></div>
+    <div class="row-end">
+      <button value="cancel" class="btn ghost">취소</button>
+      <button value="save" class="btn primary">저장</button>
+    </div>
+  </form>
+</dialog>
+
+<script>window.QUIZ_STAGE = 1;</script>
+<script src="quiz-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

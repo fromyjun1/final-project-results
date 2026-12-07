@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>선생님 모드 - 퀴즈 성적 종합 보고서</title>
+<style>
+body{font-family:"Pretendard","Malgun Gothic",sans-serif;background:#f5f3ff;color:#1e1b4b;margin:0;padding:32px 16px}
+.wrap{max-width:1100px;margin:0 auto} h1{margin:0 0 4px} .sub{color:#6b7280;margin-bottom:24px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 8px 24px rgba(76,29,149,.07)}
+.card b{font-size:28px;color:#7c3aed;display:block} .card span{color:#6b7280;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 2fr;gap:14px;margin-bottom:22px}
+.bar{display:grid;grid-template-columns:90px 1fr 48px;align-items:center;gap:8px;margin:10px 0;font-size:14px}
+.track{height:12px;background:#ede9fe;border-radius:99px;overflow:hidden} .fill{height:100%;background:#7c3aed}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff} th,td{padding:10px 8px;border-bottom:1px solid #eee;text-align:center}
+th{background:#f5f3ff} .g{display:inline-block;width:26px;height:26px;line-height:26px;border-radius:8px;color:#fff;font-weight:700}
+.gA{background:#16a34a} .gB{background:#2563eb} .gC{background:#f59e0b} .gD{background:#dc2626}
+.dist span{display:inline-block;margin-right:14px} footer{color:#6b7280;font-size:12px;margin-top:16px}
+@media(max-width:760px){.cards,.grid{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="wrap">
+<h1>👩‍🏫 퀴즈 성적 종합 보고서</h1>
+<p class="sub">생성 시각 2026-12-08 06:52 · 등급은 정답률 순위에 따른 상대평가(A 상위 20% / B 30% / C 30% / D 20%)</p>
+<div class="cards">
+<div class="card"><b>8명</b><span>참여 학생</span></div>
+<div class="card"><b>23회</b><span>총 플레이</span></div>
+<div class="card"><b>66.3%</b><span>평균 정답률</span></div>
+<div class="card dist"><span>A 1</span><span>B 3</span><span>C 2</span><span>D 2</span><br><span>등급 분포</span></div>
+</div>
+<div class="grid"><div class="card"><h3>카테고리별 평균 정답률</h3><div class='bar'><span>한국사</span><div class='track'><div class='fill' style='width:70%'></div></div><b>70%</b></div><div class='bar'><span>과학</span><div class='track'><div class='fill' style='width:63%'></div></div><b>63%</b></div><div class='bar'><span>지리</span><div class='track'><div class='fill' style='width:60%'></div></div><b>60%</b></div><div class='bar'><span>예술과 문화</span><div class='track'><div class='fill' style='width:72%'></div></div><b>72%</b></div></div>
+<div class="card"><h3>지도 포인트</h3><ul>
+<li>가장 취약한 분야: <b>지리</b>. 해당 분야 복습 퀴즈를 추가로 배정하세요.</li>
+<li>D 등급 학생은 힌트 사용 기록과 오답 분야를 함께 확인해 맞춤 지도를 권장합니다.</li>
+<li>상세 수치는 report_detailed.csv에서 정렬·필터해 볼 수 있습니다.</li></ul></div></div>
+<table><thead><tr><th>순위</th><th>학생</th><th>등급</th><th>플레이</th><th>평균 점수</th><th>최고 점수</th><th>정답률</th><th>한국사</th><th>과학</th><th>지리</th><th>예술과 문화</th><th>보완 필요</th></tr></thead>
+<tbody><tr><td>1</td><td>민준</td><td><span class='g gA'>A</span></td><td>3</td><td>151.7</td><td>160</td><td>91.7%</td><td>100%</td><td>89%</td><td>89%</td><td>89%</td><td>과학</td></tr>
+<tr><td>2</td><td>지우</td><td><span class='g gB'>B</span></td><td>4</td><td>128.8</td><td>155</td><td>79.2%</td><td>83%</td><td>67%</td><td>83%</td><td>83%</td><td>과학</td></tr>
+<tr><td>3</td><td>하은</td><td><span class='g gB'>B</span></td><td>2</td><td>125.0</td><td>140</td><td>75.0%</td><td>83%</td><td>50%</td><td>83%</td><td>83%</td><td>과학</td></tr>
+<tr><td>4</td><td>수아</td><td><span class='g gB'>B</span></td><td>3</td><td>108.3</td><td>120</td><td>69.4%</td><td>67%</td><td>78%</td><td>67%</td><td>67%</td><td>예술과 문화</td></tr>
+<tr><td>5</td><td>서연</td><td><span class='g gC'>C</span></td><td>4</td><td>111.2</td><td>155</td><td>62.5%</td><td>67%</td><td>50%</td><td>42%</td><td>92%</td><td>지리</td></tr>
+<tr><td>6</td><td>도윤</td><td><span class='g gC'>C</span></td><td>2</td><td>95.0</td><td>95</td><td>62.5%</td><td>67%</td><td>50%</td><td>67%</td><td>67%</td><td>과학</td></tr>
+<tr><td>7</td><td>지호</td><td><span class='g gD'>D</span></td><td>2</td><td>70.0</td><td>90</td><td>45.8%</td><td>50%</td><td>67%</td><td>17%</td><td>50%</td><td>지리</td></tr>
+<tr><td>8</td><td>예준</td><td><span class='g gD'>D</span></td><td>3</td><td>76.7</td><td>95</td><td>44.4%</td><td>44%</td><td>56%</td><td>33%</td><td>44%</td><td>지리</td></tr></tbody></table>
+<footer>quiz-game · /teacher-dashboard 로 생성</footer></div></body></html>

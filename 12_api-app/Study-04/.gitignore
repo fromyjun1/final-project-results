@@ -1,0 +1,12 @@
+# 비밀 정보
+.env
+.env.*
+!.env.example
+# 앱 데이터 · 백업
+data/
+backup/
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/

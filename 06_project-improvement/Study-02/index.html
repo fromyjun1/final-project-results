@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>할 일 관리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <h1>📝 할 일 관리</h1>
+    <button id="theme-toggle" class="icon-btn" title="다크 모드 (Ctrl+Shift+D)">🌙</button>
+  </header>
+
+  <p id="quote" class="quote"></p>
+
+  <div class="layout">
+    <aside class="side">
+      <section class="card dashboard">
+        <h2>진행률</h2>
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120" class="ring">
+            <circle cx="60" cy="60" r="52" class="ring-bg"/>
+            <circle cx="60" cy="60" r="52" class="ring-fg" id="ring-fg"/>
+          </svg>
+          <div class="ring-text"><b id="total-percent">0%</b><span id="total-count">0 / 0</span></div>
+        </div>
+        <div id="category-progress" class="mini-progress"></div>
+      </section>
+
+      <section class="card">
+        <h2>보기</h2>
+        <div class="filters" id="category-filters">
+          <button class="chip active" data-cat="all">전체</button>
+          <button class="chip" data-cat="업무">💼 업무</button>
+          <button class="chip" data-cat="개인">🏠 개인</button>
+          <button class="chip" data-cat="공부">📚 공부</button>
+        </div>
+        <div class="filters" id="status-filters">
+          <button class="chip active" data-status="all">모두</button>
+          <button class="chip" data-status="active">진행 중</button>
+          <button class="chip" data-status="done">완료</button>
+        </div>
+      </section>
+      <section class="card">
+        <h2>🤖 자동 분류</h2>
+        <div class="auto-actions">
+          <button id="auto-reclassify" class="btn ghost">자동 재분류</button>
+          <button id="auto-settings" class="btn ghost">분류 설정</button>
+        </div>
+        <p class="hint" id="auto-status"></p>
+      </section>
+    </aside>
+
+    <main class="main">
+      <section class="card">
+        <form id="todo-form" class="todo-form">
+          <input id="todo-input" type="text" placeholder="새로운 할 일을 입력하세요…" maxlength="100" autocomplete="off">
+          <select id="todo-category">
+            <option value="업무">💼 업무</option>
+            <option value="개인">🏠 개인</option>
+            <option value="공부">📚 공부</option>
+          </select>
+          <button type="submit" class="btn primary">추가</button>
+        </form>
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="🔍 할 일 검색…">
+          <select id="sort">
+            <option value="newest">최신순</option>
+            <option value="oldest">오래된순</option>
+            <option value="name">이름순</option>
+            <option value="active-first">미완료 우선</option>
+            <option value="category">카테고리순</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="card">
+        <ul id="todo-list" class="todo-list"></ul>
+        <p id="empty" class="empty">할 일이 없어요. 새로운 할 일을 추가해 보세요! ✨</p>
+        <div class="list-footer">
+          <span id="remaining"></span>
+          <div class="footer-actions">
+            <button id="export" class="btn ghost">내보내기</button>
+            <button id="import" class="btn ghost">가져오기</button>
+            <input id="import-file" type="file" accept="application/json" hidden>
+            <button id="clear-done" class="btn danger">완료된 항목 삭제</button>
+          </div>
+        </div>
+        <p class="hint">더블 클릭: 수정 · <kbd>/</kbd> 입력창으로 이동 · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> 다크 모드 · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> 완료 항목 삭제</p>
+      </section>
+    </main>
+  </div>
+</div>
+<dialog id="settings-dialog">
+  <form method="dialog" class="dialog-body">
+    <h2>분류 설정</h2>
+    <label class="switch-row"><input type="checkbox" id="auto-enabled"> 할 일 추가 시 자동 분류 추천 사용</label>
+    <label>💼 업무 키워드<textarea id="kw-업무" rows="2"></textarea></label>
+    <label>🏠 개인 키워드<textarea id="kw-개인" rows="2"></textarea></label>
+    <label>📚 공부 키워드<textarea id="kw-공부" rows="2"></textarea></label>
+    <p class="hint">키워드는 쉼표(,)로 구분해 입력하세요.</p>
+    <div class="dialog-actions">
+      <button value="reset" class="btn ghost">기본값</button>
+      <button value="cancel" class="btn ghost">취소</button>
+      <button value="save" class="btn primary">저장</button>
+    </div>
+  </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

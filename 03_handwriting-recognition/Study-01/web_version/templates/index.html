@@ -1,0 +1,99 @@
+<!-- Created: 2026-12-08 07:00 (KST) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Handwritten Digit Recognizer (Web)</title>
+<style>
+  body { font-family: "Segoe UI", sans-serif; background: #f4f6fb; display: flex; justify-content: center; padding: 32px 12px; margin: 0; }
+  .card { background: #fff; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.08); padding: 28px; width: 100%; max-width: 640px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: #666; margin: 0 0 20px; }
+  .row { display: flex; gap: 28px; flex-wrap: wrap; }
+  canvas { border: 2px solid #c9ced8; border-radius: 12px; touch-action: none; background: #fff; cursor: crosshair; }
+  .buttons { display: flex; gap: 10px; margin-top: 12px; }
+  button { flex: 1; padding: 10px; border: none; border-radius: 8px; font-size: 15px; cursor: pointer; }
+  #clear { background: #e8eaf0; }
+  #recognize { background: #4285f4; color: #fff; }
+  .result { flex: 1; min-width: 220px; }
+  #digit { font-size: 72px; font-weight: 700; color: #4285f4; line-height: 1; }
+  #conf { color: #555; margin-bottom: 16px; }
+  .bar { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 4px 0; }
+  .bar span.track { flex: 1; height: 10px; background: #eef0f5; border-radius: 99px; overflow: hidden; }
+  .bar span.fill { display: block; height: 100%; background: #4285f4; width: 0; transition: width .3s; }
+  #error { color: #d93025; min-height: 20px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Handwritten Digit Recognizer</h1>
+  <p class="sub">Draw a digit from 0 to 9, then press Recognize.</p>
+  <div class="row">
+    <div>
+      <canvas id="pad" width="280" height="280"></canvas>
+      <div class="buttons">
+        <button id="clear">Clear</button>
+        <button id="recognize">Recognize</button>
+      </div>
+    </div>
+    <div class="result">
+      <div id="digit">?</div>
+      <div id="conf">Confidence: -</div>
+      <div id="bars"></div>
+      <div id="error"></div>
+    </div>
+  </div>
+</div>
+<script>
+const canvas = document.getElementById('pad');
+const ctx = canvas.getContext('2d');
+ctx.lineWidth = 20; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#000';
+let drawing = false;
+
+function pos(e) {
+  const r = canvas.getBoundingClientRect();
+  const p = e.touches ? e.touches[0] : e;
+  return { x: (p.clientX - r.left) * canvas.width / r.width, y: (p.clientY - r.top) * canvas.height / r.height };
+}
+function start(e) { drawing = true; const p = pos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x, p.y); ctx.stroke(); e.preventDefault(); }
+function move(e) { if (!drawing) return; const p = pos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); e.preventDefault(); }
+function end() { drawing = false; }
+['mousedown', 'touchstart'].forEach(ev => canvas.addEventListener(ev, start));
+['mousemove', 'touchmove'].forEach(ev => canvas.addEventListener(ev, move));
+['mouseup', 'mouseleave', 'touchend'].forEach(ev => canvas.addEventListener(ev, end));
+
+function renderBars(probs) {
+  document.getElementById('bars').innerHTML = probs.map((p, d) =>
+    `<div class="bar"><b>${d}</b><span class="track"><span class="fill" style="width:${(p * 100).toFixed(1)}%"></span></span>${(p * 100).toFixed(1)}%</div>`).join('');
+}
+renderBars(new Array(10).fill(0));
+
+document.getElementById('clear').onclick = () => {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  document.getElementById('digit').textContent = '?';
+  document.getElementById('conf').textContent = 'Confidence: -';
+  document.getElementById('error').textContent = '';
+  renderBars(new Array(10).fill(0));
+};
+
+document.getElementById('recognize').onclick = async () => {
+  const err = document.getElementById('error');
+  err.textContent = '';
+  try {
+    const res = await fetch('/predict', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ image: canvas.toDataURL('image/png') })
+    });
+    const data = await res.json();
+    if (!res.ok) { err.textContent = data.error || 'Prediction failed.'; return; }
+    document.getElementById('digit').textContent = data.digit;
+    document.getElementById('conf').textContent = `Confidence: ${(data.confidence * 100).toFixed(1)}%`;
+    renderBars(data.probabilities);
+  } catch (e) {
+    err.textContent = 'Cannot reach the server. Is app.py running?';
+  }
+};
+</script>
+</body>
+</html>
