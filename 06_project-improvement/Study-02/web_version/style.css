@@ -76,7 +76,7 @@ kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; font-si
 
 /* 자동 분류 */
 .auto-actions { display: flex; gap: 8px; }
-dialog { border: none; border-radius: 16px; padding: 0; background: var(--card); color: var(--text); width: min(92vw, 440px); box-shadow: var(--shadow); }
+dialog { margin: auto; border: none; border-radius: 16px; padding: 0; background: var(--card); color: var(--text); width: min(92vw, 440px); box-shadow: var(--shadow); }
 dialog::backdrop { background: rgba(0, 0, 0, .4); }
 .dialog-body { padding: 22px; display: flex; flex-direction: column; gap: 10px; }
 .dialog-body label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
