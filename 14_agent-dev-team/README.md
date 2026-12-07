@@ -21,7 +21,7 @@ PM, 백엔드, 프런트엔드, QA, AI 통합 전문가 **서브에이전트 5�
 | `Study-05/PRD_PDF_Summary_App.md` | | PM 에이전트가 작성한 PDF 요약 앱 기획서 |
 
 ## 실행 (API 키 설정)
-두 앱 모두 OpenRouter `deepseek/deepseek-chat-v3.1:free` 모델을 사용합니다.
+두 앱 모두 OpenRouter `openrouter/free`(무료 모델 자동 선택)를 사용합니다. 강의에서 쓴 `deepseek/deepseek-chat-v3.1:free`는 무료 제공이 끝나 바꿨습니다.
 - **방법 1 (간단)**: HTML 파일을 더블 클릭 → 화면의 [🔑 API 키 설정]에 키 입력(이 브라우저에만 저장)
 - **방법 2 (.env 사용)**: `Study-05`에 `.env`를 만들고 `python -m http.server 8000` 실행 → http://localhost:8000 접속
   - 이 방법은 같은 폴더의 `.env`를 읽으므로 **내 컴퓨터(localhost)에서만** 사용하세요.
